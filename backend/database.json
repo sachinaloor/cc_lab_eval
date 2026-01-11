@@ -1,0 +1,31 @@
+{
+    "dev": {
+        "driver": "pg",
+        "user": "postgres",
+        "password": "postgres",
+        "host": "postgres",
+        "database": "Examseat",
+        "port": 5432,
+        "schema": "public"
+    },
+    "production": {
+        "driver": "pg",
+        "user": {
+            "ENV": "POSTGRES_USER"
+        },
+        "password": {
+            "ENV": "POSTGRES_PASSWORD"
+        },
+        "host": {
+            "ENV": "POSTGRES_HOST"
+        },
+        "database": {
+            "ENV": "POSTGRES_DB"
+        },
+        "port": 5432,
+        "schema": "public",
+        "ssl": {
+            "rejectUnauthorized": false
+        }
+    }
+}
